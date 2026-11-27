@@ -1,0 +1,9 @@
+#root{
+    background-color: green;
+    color: whitesmoke;
+    padding: 16px;
+}
+
+img{
+    max-height: 400px;
+}
