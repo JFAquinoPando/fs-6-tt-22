@@ -37,6 +37,6 @@ function mostrarSpiderman(){
 boton.addEventListener("click", mostrarBatman)
 contenedorImagen.addEventListener("click", mostrarSpiderman)
 reproducirBtn.addEventListener("click", function () {
-    const nuevoSonido = new Audio("./../recursos/spiderman-meme-song.mp3")
+    const nuevoSonido = new Audio("./recursos/spiderman-meme-song.mp3")
     nuevoSonido.play()
 })
